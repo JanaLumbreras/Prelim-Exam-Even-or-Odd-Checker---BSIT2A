@@ -1,0 +1,7 @@
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\bin\Debug\EvenOrOddChecker.exe.config
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\bin\Debug\EvenOrOddChecker.exe
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\bin\Debug\EvenOrOddChecker.pdb
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\obj\Debug\EvenOrOddChecker.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\obj\Debug\EvenOrOddChecker.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\obj\Debug\EvenOrOddChecker.exe
+C:\Users\1\source\repos\EvenOrOddChecker\EvenOrOddChecker\obj\Debug\EvenOrOddChecker.pdb
